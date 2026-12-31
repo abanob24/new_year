@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#35152e">
+<meta name="description" content="A little winter surprise for 2027.">
+<title>dodo ♡ silvy</title>
+<link rel="stylesheet" href="./vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="./styles.css">
+<link rel="preload" href="./assets/winter.webp" as="image">
+<link rel="preload" href="./assets/envelope.webp" as="image">
+<script defer src="./vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script defer src="./letter.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<div class="scene" aria-hidden="true"></div>
+<div class="scene-shade" aria-hidden="true"></div>
+<div id="snow" class="particles" aria-hidden="true"></div>
+<div id="hearts" class="particles hearts" aria-hidden="true"></div>
+<div id="celebration" class="particles celebration" aria-hidden="true"></div>
+<header class="topbar d-flex justify-content-between align-items-center">
+ <span class="date-mark">DEC 31 <span aria-hidden="true">✧</span> 2026</span>
+ <button class="music btn rounded-pill" id="music" type="button" aria-pressed="false"><span id="musicSymbol" aria-hidden="true">♫</span><span id="musicLabel">Play piano</span></button>
+</header>
+<main class="main container-fluid d-flex align-items-center justify-content-center" id="main">
+ <section id="locked" class="locked">
+  <div class="star" aria-hidden="true">✦</div>
+  <p class="names">dodo <span>♡</span> silvy</p>
+  <div class="ornament" aria-hidden="true"><i></i>♡<i></i></div>
+  <h1>Our First Moment<br class="mobile-only"> of 2027</h1>
+  <p class="subtitle">A little surprise is waiting for you...</p>
+  <div class="envelope-stage" id="envelopeStage">
+   <div class="envelope-halo" aria-hidden="true"></div>
+   <div class="open-envelope" aria-hidden="true"><div class="open-flap"></div><div class="envelope-pocket"></div></div>
+   <img class="envelope" src="./assets/envelope.webp" alt="A blush pink envelope sealed with a silver heart">
+  </div>
+  <div id="countdown" class="countdown row g-2 flex-nowrap" aria-label="Time remaining until January 1, 2027">
+   <div class="col-3"><div class="digit w-100"><strong id="days">--</strong><span>Days</span></div></div>
+   <div class="col-3"><div class="digit w-100"><strong id="hours">--</strong><span>Hours</span></div></div>
+   <div class="col-3"><div class="digit w-100"><strong id="minutes">--</strong><span>Minutes</span></div></div>
+   <div class="col-3"><div class="digit w-100"><strong id="seconds">--</strong><span>Seconds</span></div></div>
+  </div>
+  <div class="seal-status" id="sealStatus"><span aria-hidden="true">♡</span> Sealed Until Midnight</div>
+  <p class="target">January 1, 2027 · 12:00 AM <span class="timezone">Egypt time</span></p>
+  <p class="connection" id="connection" role="status" aria-live="polite">Countdown to midnight in Egypt</p>
+ </section>
+ <section id="revealed" class="revealed" hidden>
+  <div class="star" aria-hidden="true">✦</div>
+  <p class="names">dodo <span>♡</span> silvy</p>
+  <div class="ornament" aria-hidden="true"><i></i>♡<i></i></div>
+  <h1>Happy New Year, Silvy!</h1>
+  <p class="subtitle">January 1, 2027</p>
+  <div class="letter-wrap">
+   <div class="letter-actions d-flex justify-content-center flex-wrap"><button type="button" id="showAll" class="pill btn rounded-pill">Show Full Letter</button><button id="replay" class="pill btn rounded-pill" type="button" hidden>Read Again ♡</button></div>
+   <article id="letter" class="letter" aria-label="Your love letter" dir="auto"></article>
+  </div>
+ </section>
+</main>
+<audio id="piano" src="./assets/piano.mp3" preload="auto" autoplay loop playsinline></audio>
+<noscript><p class="notice">Please enable JavaScript to open your surprise.</p></noscript>
+</body>
+</html>
